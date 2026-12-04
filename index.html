@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nguyễn Bình Phước - 231A010795">
+  <title>Bài 35 - Form đăng ký | Bình Phước</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <aside class="side">
+      <div class="side-icon">📝</div>
+      <h2>Chào mừng bạn!</h2>
+      <p>Tạo tài khoản để bắt đầu sử dụng dịch vụ.</p>
+      <p class="owner">Nguyễn Bình Phước<br>MSSV 231A010795</p>
+    </aside>
+
+    <form id="formDangKy" class="form" novalidate>
+      <h1>Đăng ký</h1>
+      <p class="sub">Bài tập 35 – Form đăng ký người dùng</p>
+
+      <label for="ten">Tên</label>
+      <input type="text" id="ten" maxlength="50" placeholder="Nhập tên của bạn" autocomplete="name">
+      <p class="loi" id="loiTen"></p>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" maxlength="100" placeholder="vidu@email.com" autocomplete="email">
+      <p class="loi" id="loiEmail"></p>
+
+      <label for="matKhau">Mật khẩu</label>
+      <div class="pass-wrap">
+        <input type="password" id="matKhau" maxlength="64" placeholder="Nhập mật khẩu" autocomplete="new-password">
+        <button type="button" id="btnHien" class="btn-eye" aria-label="Hiện mật khẩu">Hiện</button>
+      </div>
+      <ul class="dieu-kien" id="dieuKien">
+        <li data-rule="len">Ít nhất 8 ký tự</li>
+        <li data-rule="upper">Có chữ hoa (A–Z)</li>
+        <li data-rule="lower">Có chữ thường (a–z)</li>
+        <li data-rule="num">Có số (0–9)</li>
+      </ul>
+      <p class="loi" id="loiMatKhau"></p>
+
+      <label class="check">
+        <input type="checkbox" id="dongY">
+        <span>Tôi đồng ý với điều khoản sử dụng</span>
+      </label>
+      <p class="loi" id="loiDongY"></p>
+
+      <button type="submit" id="btnDangKy" class="btn-submit">Tạo tài khoản</button>
+      <div id="thongBao" class="thong-bao" role="status" hidden></div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
